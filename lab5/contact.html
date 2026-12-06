@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Написать мне</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="site-header__logo" href="index.html">Freeride <span class="site-header__logo-accent">Diary</span></a>
+    <nav class="site-header__nav">
+      <a class="site-header__link" href="index.html">Обо мне</a>
+      <a class="site-header__link" href="history.html">История фрирайда</a>
+      <a class="site-header__link" href="rampage.html">Red Bull Rampage</a>
+      <a class="site-header__link site-header__link--current" href="contact.html">Написать мне</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <div class="hero__inner">
+      <h1 class="hero__title">Написать <span class="hero__accent">мне</span></h1>
+      <p class="hero__text">Хочешь покататься вместе или спросить что-то про сайт — оставь сообщение.</p>
+    </div>
+  </section>
+
+  <main class="content">
+
+    <h2 class="section-title">Форма обратной связи</h2>
+    <form class="form" id="contact-form" action="http://127.0.0.1:8000/feedback" method="post" novalidate>
+      <fieldset class="form__fields">
+        <div class="form__field">
+          <label class="form__label" for="name">Имя</label>
+          <input class="form__control" type="text" id="name" name="name" autocomplete="name" aria-describedby="name-hint" required>
+          <span class="form__hint" id="name-hint" aria-live="polite"></span>
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="email">Email</label>
+          <input class="form__control" type="email" id="email" name="email" autocomplete="email" aria-describedby="email-hint" required>
+          <span class="form__hint" id="email-hint" aria-live="polite"></span>
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="topic">Тема</label>
+          <select class="form__control" id="topic" name="topic">
+            <option>Покататься вместе</option>
+            <option>Вопрос про фрирайд</option>
+            <option>Другое</option>
+          </select>
+        </div>
+        <div class="form__field">
+          <label class="form__label" for="message">Сообщение</label>
+          <textarea class="form__control form__control--area" id="message" name="message" rows="5" aria-describedby="message-hint" required></textarea>
+          <span class="form__hint" id="message-hint" aria-live="polite"></span>
+        </div>
+        <div class="form__field">
+          <label class="form__agreement">
+            <input class="form__checkbox" type="checkbox" id="agreement" name="agreement" aria-describedby="agreement-hint" required>
+            Согласен на обработку персональных данных
+          </label>
+          <span class="form__hint" id="agreement-hint" aria-live="polite"></span>
+        </div>
+        <button class="button" type="submit">Отправить</button>
+      </fieldset>
+      <p class="form__status" id="form-status" role="status"></p>
+    </form>
+  </main>
+
+  <footer class="site-footer">Если вы правда прочитали до конца, то мне очень приятно)</footer>
+
+  <script src="js/feedback-request.js"></script>
+  <script src="js/contact-form.js"></script>
+</body>
+</html>
