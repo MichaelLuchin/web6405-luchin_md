@@ -1,0 +1,153 @@
+{
+  "/rampage-results": {
+    "get": {
+      "data": [
+        {
+          "year": 2001,
+          "winner": "Уэйд Симмонс",
+          "country": "Канада",
+          "points": 78.4
+        },
+        {
+          "year": 2002,
+          "winner": "Тайлер Классен",
+          "country": "Канада",
+          "points": 79.6
+        },
+        {
+          "year": 2003,
+          "winner": "Седрик Грасиа",
+          "country": "Франция",
+          "points": 88.8
+        },
+        {
+          "year": 2004,
+          "winner": "Кайл Стрейт",
+          "country": "США",
+          "points": 85.8
+        },
+        {
+          "year": 2008,
+          "winner": "Брэндон Семенюк",
+          "country": "Канада",
+          "points": 82.2
+        },
+        {
+          "year": 2010,
+          "winner": "Кэм Зинк",
+          "country": "США",
+          "points": 89.2
+        },
+        {
+          "year": 2012,
+          "winner": "Курт Сорж",
+          "country": "Канада",
+          "points": 86.75
+        },
+        {
+          "year": 2013,
+          "winner": "Кайл Стрейт",
+          "country": "США",
+          "points": 87.5
+        },
+        {
+          "year": 2014,
+          "winner": "Андреу Лакондегуи",
+          "country": "Испания",
+          "points": 95.25
+        },
+        {
+          "year": 2015,
+          "winner": "Курт Сорж",
+          "country": "Канада",
+          "points": 96.5
+        },
+        {
+          "year": 2016,
+          "winner": "Брэндон Семенюк",
+          "country": "Канада",
+          "points": 84.33
+        },
+        {
+          "year": 2017,
+          "winner": "Курт Сорж",
+          "country": "Канада",
+          "points": 92.66
+        },
+        {
+          "year": 2018,
+          "winner": "Бретт Ридер",
+          "country": "Канада",
+          "points": 89.66
+        },
+        {
+          "year": 2019,
+          "winner": "Брэндон Семенюк",
+          "country": "Канада",
+          "points": 92.33
+        },
+        {
+          "year": 2021,
+          "winner": "Брэндон Семенюк",
+          "country": "Канада",
+          "points": 89.0
+        },
+        {
+          "year": 2022,
+          "winner": "Бретт Ридер",
+          "country": "Канада",
+          "points": 90.66
+        },
+        {
+          "year": 2023,
+          "winner": "Кэм Зинк",
+          "country": "США",
+          "points": 95.0
+        },
+        {
+          "year": 2024,
+          "winner": "Брэндон Семенюк",
+          "country": "Канада",
+          "points": 92.73
+        },
+        {
+          "year": 2025,
+          "winner": "Хейден Заблотни",
+          "country": "США",
+          "points": 96.0
+        },
+        {
+          "year": 2026,
+          "winner": "Победитель не определён (соревнования отменили посреди заездов из-за ветра)",
+          "country": null,
+          "points": null
+        }
+      ],
+      "women": [
+        {
+          "year": 2024,
+          "winner": "Робин Гумс",
+          "country": "Новая Зеландия",
+          "points": 85.0
+        },
+        {
+          "year": 2025,
+          "winner": "Робин Гумс",
+          "country": "Новая Зеландия",
+          "points": 89.5
+        },
+        {
+          "year": 2026,
+          "winner": "Робин Гумс",
+          "country": "Новая Зеландия",
+          "points": 93.5
+        }
+      ]
+    }
+  },
+  "/feedback": {
+    "post": {
+      "ok": true
+    }
+  }
+}
